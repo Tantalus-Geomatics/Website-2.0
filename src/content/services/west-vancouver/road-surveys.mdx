@@ -2,7 +2,7 @@
 title: "Road Surveys in West Vancouver"
 description: "Professional Road Surveys in West Vancouver, establishing legal boundaries, alignments, horizontal curves, and geometric layouts for strata roads, forest service roads, access roads or highways."
 locationName: 'West Vancouver'
-heroImage: '/images/west-vancouver.webp'
+heroImage: '/images/west-vancouver/20261013_132104.webp'
 localAuthorityName: 'District of West Vancouver'
 municipalLink: 'https://westvancouver.ca/business-development/building-development'
 serviceName: "Road Surveys"
@@ -11,6 +11,14 @@ serviceName: "Road Surveys"
 import ServiceTemplate from '../../../templates/ServiceTemplate'
 
 export const metadata = {
+  heroImageAlt: "A survey tripod and cones beside a house and tall trees, on the shoulder of a road.",
+  galleryImages: [
+    {
+      "src": "/images/west-vancouver/20261013_132104.webp",
+      "alt": "A survey tripod and cones beside a house and tall trees, on the shoulder of a road.",
+      "caption": "A tripod and cones on a road shoulder."
+    }
+  ],
   schema: {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
@@ -19,7 +27,7 @@ export const metadata = {
   "url": "https://www.tantalusgeomatics.com/west-vancouver/services/road-surveys/",
   "telephone": "+16042139934",
   "priceRange": "$$",
-  "image": "https://www.tantalusgeomatics.com/images/west-vancouver.webp",
+  "image": "https://www.tantalusgeomatics.com/images/west-vancouver/20261013_132104.webp",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "West Vancouver",
@@ -44,7 +52,7 @@ export const metadata = {
   title: "Road Surveys in West Vancouver",
   description: "Professional Road Surveys in West Vancouver, establishing legal boundaries, alignments, horizontal curves, and geometric layouts for strata roads, forest service roads, access roads or highways.",
   locationName: 'West Vancouver',
-  heroImage: '/images/west-vancouver.webp',
+  heroImage: '/images/west-vancouver/20261013_132104.webp',
   localAuthorityName: 'District of West Vancouver',
   municipalLink: 'https://westvancouver.ca/business-development/building-development',
   serviceName: "Road Surveys",
@@ -132,10 +140,5 @@ export default ({ children }) => (
 )
 
 Whether designing new transportation infrastructure, dedicating public access for a major municipal subdivision, or resolving historical access rights in <span className="text-brand-green font-semibold">West Vancouver</span>, the establishment and surveying of roads is an intensely regulated legal process. 
-
-<picture className="w-full md:w-1/2 md:float-right mb-6 md:ml-8 md:mb-8 block">
-  <source srcSet="/images/road-surveys.webp" type="image/webp" sizes="(max-width: 768px) 100vw, 600px" />
-  <img src="/images/road-surveys.webp" alt="BC Land Surveyor performing Road Surveys in West Vancouver, BC" width="600" height="400" fetchPriority="high" className="w-full h-auto rounded-2xl shadow-lg border border-slate-200 object-cover" />
-</picture>
 
 The design and creation of road sits at the intersection of provincial statutes, municipal regulations and provincial engineering design standards, and are routinely required to successfully subdivide or stratify a parcel of land. Tantalus Geomatics Land Surveying provides the professional services necessary to support the design, survey and registration of new roads.
