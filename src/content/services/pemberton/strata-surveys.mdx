@@ -1,8 +1,8 @@
 ---
 title: "Strata Surveys in Pemberton"
-description: "Professional Strata Surveys in Pemberton, creating strata lots, common property and limited common property to define ownership boundaries within strata-titled residential or commercial developments."
+description: "Strata surveys in Pemberton cover bare land strata and conversions of buildings that have already been occupied."
 locationName: 'Pemberton'
-heroImage: '/images/mt-currie.webp'
+heroImage: '/images/pemberton/strata-boulevard.webp'
 localAuthorityName: 'Village of Pemberton'
 municipalLink: 'https://www.pemberton.ca/building-development'
 serviceName: "Strata Surveys"
@@ -11,6 +11,33 @@ serviceName: "Strata Surveys"
 import ServiceTemplate from '../../../templates/ServiceTemplate'
 
 export const metadata = {
+  pageTitle: "Strata Surveys in Pemberton: Bare Land and Conversions",
+  metaDescription: "Strata surveys in Pemberton by a BC Land Surveyor: bare land strata, and conversions of occupied buildings decided by Council or the SLRD Board.",
+  heroImageAlt: "A survey rod beside a hole with pink flagging, on a grass boulevard next to a residential street.",
+  dropIntro: true,
+  concise: true,
+  renderFaqAnswers: true,
+  galleryImages: [
+    {
+      "src": "/images/pemberton/strata-boulevard.webp",
+      "alt": "A survey rod beside a hole with pink flagging, on a grass boulevard next to a residential street.",
+      "caption": "A survey rod beside a residential street."
+    }
+  ],
+  localFaqs: [
+    {
+      "question": "Who approves a strata conversion in the Village of Pemberton?",
+      "answer": "Council, unless the development procedures bylaw has delegated the decision. The approving officer may decide a conversion of a previously occupied commercial building with five or fewer units, or a previously occupied residential building with a maximum of two dwelling units. The approving officer's decision on those conversions is final and may not be appealed."
+    },
+    {
+      "question": "Who approves a conversion outside the Village?",
+      "answer": "The board of the Squamish-Lillooet Regional District, for land in the regional district that is not inside a municipality. A new bare land strata on that land still goes to the provincial approving officer."
+    },
+    {
+      "question": "What does the Village charge?",
+      "answer": "Fees and Charges Bylaw No. 905 sets the bare land strata application at $500 and a strata title conversion at $500. An extension of a tentative approval letter is $200."
+    }
+  ],
   schema: {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
@@ -19,7 +46,7 @@ export const metadata = {
   "url": "https://www.tantalusgeomatics.com/pemberton/services/strata-surveys/",
   "telephone": "+16042139934",
   "priceRange": "$$",
-  "image": "https://www.tantalusgeomatics.com/images/mt-currie.webp",
+  "image": "https://www.tantalusgeomatics.com/images/pemberton/strata-boulevard.webp",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Pemberton",
@@ -42,9 +69,9 @@ export const metadata = {
   }
 },
   title: "Strata Surveys in Pemberton",
-  description: "Professional Strata Surveys in Pemberton, creating strata lots, common property and limited common property to define ownership boundaries within strata-titled residential or commercial developments.",
+  description: "Strata surveys in Pemberton cover bare land strata and conversions of buildings that have already been occupied.",
   locationName: 'Pemberton',
-  heroImage: '/images/mt-currie.webp',
+  heroImage: '/images/pemberton/strata-boulevard.webp',
   localAuthorityName: 'Village of Pemberton',
   municipalLink: 'https://www.pemberton.ca/building-development',
   serviceName: "Strata Surveys",
@@ -131,11 +158,10 @@ export default ({ children }) => (
   </ServiceTemplate>
 )
 
-Over the lifespan of a development in <span className="text-brand-green font-semibold">Pemberton</span>, the **Strata Property Act** provides a powerful mechanism to create individual ownership of units while maintaining communal governance over common property. Creating or altering strata lots is a complex and strictly regulated process. Tantalus Geomatics Land Surveying provides the professional services necessary to support all aspects of your strata development, from the initial planning to strata plan certification.
 
-<picture className="w-full md:w-1/2 md:float-right mb-6 md:ml-8 md:mb-8 block">
-  <source srcSet="/images/strata-surveys.webp" type="image/webp" sizes="(max-width: 768px) 100vw, 600px" />
-  <img src="/images/strata-surveys.webp" alt="BC Land Surveyor performing Strata Surveys in Pemberton, BC" width="600" height="400" fetchPriority="high" className="w-full h-auto rounded-2xl shadow-lg border border-slate-200 object-cover" />
-</picture>
+**What our survey provides.** A strata survey in Pemberton defines the strata lots. The Village treats bare land strata as a subdivision and sends it to the approving officer. A building that people have already lived in, or used, is a conversion, and that decision sits with a different authority.
 
-Our comprehensive strata surveying services cover all classifications of strata developments, offering solutions tailored to your specific project need including support for **Building Strata** developments, **Bare Land Strata** developments, **Phased Strata** developments, and **Strata Plan Amendments**. We guide developers and strata corporations through voting and registration requirements, interpreting strata bylaws, defining extents of strata lots and limited common property (LCP), and converting common property to other ownership forms by preparing amending sheets for LTSA registration.
+**Conversions in the Village.** The Strata Property Act says a strata plan that includes a previously occupied building is submitted to the approving authority. In a municipality that is the municipal council. [Development Procedures Bylaw No. 887, 2020](https://www.pemberton.ca/public/download/files/322327) says Council is that authority unless the bylaw delegates it. The approving officer may perform those duties for a previously occupied commercial building with five or fewer units, or a previously occupied residential building with a maximum of two dwelling units. The approving officer's decision on those delegated conversions is final and may not be appealed. The Village fee for a strata title conversion is $500.
+
+**Outside the Village.** On land in the Squamish-Lillooet Regional District that is not inside a municipality, the approving authority for a previously occupied building is the regional board. A new bare land strata, or another new subdivision, still goes to the provincial approving officer. The regional district reviews that application. It does not approve it. The Village fee for a bare land strata application is $500.
+

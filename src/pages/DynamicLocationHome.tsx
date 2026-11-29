@@ -24,6 +24,13 @@ const WHISTLER_HUB_PHOTOS = [
   },
 ];
 
+const PEMBERTON_HUB_PHOTOS = [
+  {
+    src: '/images/mt-currie.webp',
+    alt: 'A gravel track across a green field, with a snow-covered mountain range beyond.',
+  },
+];
+
 const SQUAMISH_HUB_PHOTOS = [
   {
     src: '/images/squamish/hub-valley.webp',
@@ -43,7 +50,7 @@ const SQUAMISH_HUB_PHOTOS = [
 const HUB_HERO: Partial<Record<ValidLocation, string>> = {
   squamish: 'Land surveying by a BC Land Surveyor (BCLS) in Squamish, BC — boundary surveys, topographic site plans, and subdivision plans for District of Squamish applications.',
   whistler: 'Land surveying by a BC Land Surveyor (BCLS) in Whistler, BC — strata conversions, easement plans, and topographic surveys tailored to Resort Municipality of Whistler permitting requirements.',
-  pemberton: 'Land surveying by a BC Land Surveyor (BCLS) in Pemberton, BC — rural subdivisions, agricultural lot surveys, and Crown land applications tailored to Village of Pemberton requirements.',
+  pemberton: 'Land surveying by a BC Land Surveyor (BCLS) in Pemberton, BC — for the Village of Pemberton and for Squamish-Lillooet Regional District Electoral Area C.',
   'district-north-vancouver': 'Land surveying by a BC Land Surveyor (BCLS) in the District of North Vancouver — boundary surveys, subdivision plans, and covenant work tailored to DNV Development Services permitting requirements.',
   'city-north-vancouver': 'Land surveying by a BC Land Surveyor (BCLS) in the City of North Vancouver — building location surveys, lot consolidations, and strata plans tailored to CNV Community Development permitting requirements.',
 };
@@ -171,9 +178,9 @@ export default function DynamicLocationHome() {
       locationName={displayName}
       localAuthorityName={localAuthorityName}
       municipalLink={municipalLink}
-      locationImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : locationImages}
-      galleryImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : undefined}
-      heroImageAlt={locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS[0].alt : undefined}
+      locationImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS : locationImages}
+      galleryImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS : undefined}
+      heroImageAlt={locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS[0].alt : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS[0].alt : undefined}
     >
       {locationSlug === 'squamish' ? (
         <>
@@ -183,6 +190,16 @@ export default function DynamicLocationHome() {
           </p>
           <p>
             A topographic survey or site plan is a drawing of the ground for a designer or a permit. It is not a plan deposited at the Land Title Office. What that drawing covers in Squamish is on the <Link to="/squamish/services/topographic-surveys-and-site-plans/">topographic surveys</Link> page.
+          </p>
+        </>
+      ) : locationSlug === 'pemberton' ? (
+        <>
+          <h2>Professional Land Surveying in Pemberton, BC</h2>
+          <p>
+            Tantalus Geomatics prepares boundary surveys, topographic site plans, and subdivision and strata plans in Pemberton. Inside the Village, Council appoints the approving officer. In the surrounding Squamish-Lillooet Regional District, the provincial approving officer approves a subdivision, and the regional district reviews it.
+          </p>
+          <p>
+            A topographic survey or site plan is a drawing of the ground for a designer or a permit. It is not a plan deposited at the Land Title Office. What that drawing covers is on the <Link to="/pemberton/services/topographic-surveys-and-site-plans/">topographic surveys</Link> page.
           </p>
         </>
       ) : locationSlug === 'whistler' ? (
