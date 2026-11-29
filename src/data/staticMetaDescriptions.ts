@@ -13,7 +13,7 @@ export const STATIC_META_DESCRIPTIONS = {
   "/sea-to-sky-property-line-and-boundary-staking/": "Building a fence, wall or removing a tree in the Sea to Sky? Tantalus Geomatics re-marks your legal property line before you build. BC Land Surveyor (BCLS).",
   "/squamish/": "Squamish land surveyor: Tantalus Geomatics is based in Squamish, providing boundary, topographic and subdivision plans for District of Squamish applications.",
   "/whistler/": "Whistler land surveys by Tantalus Geomatics: boundary, topographic and strata plans, including strata conversions, for the Resort Municipality of Whistler.",
-  "/pemberton/": "Tantalus Geomatics surveys Pemberton and area: boundary, topographic and subdivision surveys for Village of Pemberton and SLRD applications.",
+  "/pemberton/": "Pemberton land surveys by Tantalus Geomatics: boundary, topographic and subdivision plans for the Village and the surrounding SLRD Area C.",
   "/the-sea-to-sky/": "Land surveying across the Sea to Sky corridor, from Squamish to Whistler and Pemberton. Tantalus Geomatics delivers legal, topographic and construction surveys.",
   "/west-vancouver/": "West Vancouver land surveys by BCLS-led Tantalus Geomatics: boundary, topographic and building location surveys for District of West Vancouver permits.",
   "/bowen-island/": "Bowen Island land surveying by Tantalus Geomatics: boundary surveys, topographic site plans and legal plans for Bowen Island Municipality applications.",
