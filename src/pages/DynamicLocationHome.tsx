@@ -31,6 +31,13 @@ const PEMBERTON_HUB_PHOTOS = [
   },
 ];
 
+const WEST_VANCOUVER_HUB_PHOTOS = [
+  {
+    src: '/images/west-vancouver.webp',
+    alt: 'A rocky, tree-covered point beside calm water, with a ferry and mountains beyond.',
+  },
+];
+
 const SQUAMISH_HUB_PHOTOS = [
   {
     src: '/images/squamish/hub-valley.webp',
@@ -51,6 +58,7 @@ const HUB_HERO: Partial<Record<ValidLocation, string>> = {
   squamish: 'Land surveying by a BC Land Surveyor (BCLS) in Squamish, BC — boundary surveys, topographic site plans, and subdivision plans for District of Squamish applications.',
   whistler: 'Land surveying by a BC Land Surveyor (BCLS) in Whistler, BC — strata conversions, easement plans, and topographic surveys tailored to Resort Municipality of Whistler permitting requirements.',
   pemberton: 'Land surveying by a BC Land Surveyor (BCLS) in Pemberton, BC — for the Village of Pemberton and for Squamish-Lillooet Regional District Electoral Area C.',
+  'west-vancouver': 'Land surveying by a BC Land Surveyor (BCLS) in West Vancouver, BC — for the District of West Vancouver.',
   'district-north-vancouver': 'Land surveying by a BC Land Surveyor (BCLS) in the District of North Vancouver — boundary surveys, subdivision plans, and covenant work tailored to DNV Development Services permitting requirements.',
   'city-north-vancouver': 'Land surveying by a BC Land Surveyor (BCLS) in the City of North Vancouver — building location surveys, lot consolidations, and strata plans tailored to CNV Community Development permitting requirements.',
 };
@@ -178,9 +186,9 @@ export default function DynamicLocationHome() {
       locationName={displayName}
       localAuthorityName={localAuthorityName}
       municipalLink={municipalLink}
-      locationImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS : locationImages}
-      galleryImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS : undefined}
-      heroImageAlt={locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS[0].alt : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS[0].alt : undefined}
+      locationImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS : locationSlug === 'west-vancouver' ? WEST_VANCOUVER_HUB_PHOTOS : locationImages}
+      galleryImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS : locationSlug === 'west-vancouver' ? WEST_VANCOUVER_HUB_PHOTOS : undefined}
+      heroImageAlt={locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS[0].alt : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS[0].alt : locationSlug === 'west-vancouver' ? WEST_VANCOUVER_HUB_PHOTOS[0].alt : undefined}
     >
       {locationSlug === 'squamish' ? (
         <>
@@ -200,6 +208,16 @@ export default function DynamicLocationHome() {
           </p>
           <p>
             A topographic survey or site plan is a drawing of the ground for a designer or a permit. It is not a plan deposited at the Land Title Office. What that drawing covers is on the <Link to="/pemberton/services/topographic-surveys-and-site-plans/">topographic surveys</Link> page.
+          </p>
+        </>
+      ) : locationSlug === 'west-vancouver' ? (
+        <>
+          <h2>Professional Land Surveying in West Vancouver, BC</h2>
+          <p>
+            Tantalus prepares boundary surveys, topographic site plans, and subdivision and strata plans for the District of West Vancouver. The District's approving officer approves a subdivision. A building permit also needs a development permit when the lot is in an official community plan development permit area.
+          </p>
+          <p>
+            A topographic survey or site plan is a drawing of the ground for a designer or a permit. It is not a plan deposited at the Land Title Office. What that drawing covers is on the <Link to="/west-vancouver/services/topographic-surveys-and-site-plans/">topographic surveys</Link> page.
           </p>
         </>
       ) : locationSlug === 'whistler' ? (
