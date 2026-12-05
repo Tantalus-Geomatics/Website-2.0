@@ -38,6 +38,13 @@ const WEST_VANCOUVER_HUB_PHOTOS = [
   },
 ];
 
+const BOWEN_HUB_PHOTOS = [
+  {
+    src: '/images/bowen-island/20260828_062744.webp',
+    alt: 'Open water and a forested shore under cloud, seen from a boat.',
+  },
+];
+
 const SQUAMISH_HUB_PHOTOS = [
   {
     src: '/images/squamish/hub-valley.webp',
@@ -59,6 +66,7 @@ const HUB_HERO: Partial<Record<ValidLocation, string>> = {
   whistler: 'Land surveying by a BC Land Surveyor (BCLS) in Whistler, BC — strata conversions, easement plans, and topographic surveys tailored to Resort Municipality of Whistler permitting requirements.',
   pemberton: 'Land surveying by a BC Land Surveyor (BCLS) in Pemberton, BC — for the Village of Pemberton and for Squamish-Lillooet Regional District Electoral Area C.',
   'west-vancouver': 'Land surveying by a BC Land Surveyor (BCLS) in West Vancouver, BC — for the District of West Vancouver.',
+  'bowen-island': 'Land surveying by a BC Land Surveyor (BCLS) on Bowen Island, BC — boundary surveys, topographic site plans, and subdivision plans for Bowen Island Municipality.',
   'district-north-vancouver': 'Land surveying by a BC Land Surveyor (BCLS) in the District of North Vancouver — boundary surveys, subdivision plans, and covenant work tailored to DNV Development Services permitting requirements.',
   'city-north-vancouver': 'Land surveying by a BC Land Surveyor (BCLS) in the City of North Vancouver — building location surveys, lot consolidations, and strata plans tailored to CNV Community Development permitting requirements.',
 };
@@ -186,9 +194,9 @@ export default function DynamicLocationHome() {
       locationName={displayName}
       localAuthorityName={localAuthorityName}
       municipalLink={municipalLink}
-      locationImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS : locationSlug === 'west-vancouver' ? WEST_VANCOUVER_HUB_PHOTOS : locationImages}
-      galleryImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS : locationSlug === 'west-vancouver' ? WEST_VANCOUVER_HUB_PHOTOS : undefined}
-      heroImageAlt={locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS[0].alt : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS[0].alt : locationSlug === 'west-vancouver' ? WEST_VANCOUVER_HUB_PHOTOS[0].alt : undefined}
+      locationImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS : locationSlug === 'west-vancouver' ? WEST_VANCOUVER_HUB_PHOTOS : locationSlug === 'bowen-island' ? BOWEN_HUB_PHOTOS : locationImages}
+      galleryImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS : locationSlug === 'west-vancouver' ? WEST_VANCOUVER_HUB_PHOTOS : locationSlug === 'bowen-island' ? BOWEN_HUB_PHOTOS : undefined}
+      heroImageAlt={locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS[0].alt : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS[0].alt : locationSlug === 'west-vancouver' ? WEST_VANCOUVER_HUB_PHOTOS[0].alt : locationSlug === 'bowen-island' ? BOWEN_HUB_PHOTOS[0].alt : undefined}
     >
       {locationSlug === 'squamish' ? (
         <>
@@ -218,6 +226,16 @@ export default function DynamicLocationHome() {
           </p>
           <p>
             A topographic survey or site plan is a drawing of the ground for a designer or a permit. It is not a plan deposited at the Land Title Office. What that drawing covers is on the <Link to="/west-vancouver/services/topographic-surveys-and-site-plans/">topographic surveys</Link> page.
+          </p>
+        </>
+      ) : locationSlug === 'bowen-island' ? (
+        <>
+          <h2>Professional Land Surveying on Bowen Island, BC</h2>
+          <p>
+            Tantalus prepares boundary surveys, topographic site plans, and subdivision and strata plans for Bowen Island Municipality. Council appoints the approving officer. Official Community Plan amendments need Islands Trust Executive Committee approval. Whether the Trust approves an individual subdivision, building permit or survey is [CONFIRM].
+          </p>
+          <p>
+            A topographic survey or site plan is a drawing of the ground for a designer or a permit. It is not a plan deposited at the Land Title Office. What that drawing covers is on the <Link to="/bowen-island/services/topographic-surveys-and-site-plans/">topographic surveys</Link> page. The scheduled ferry crossing from Horseshoe Bay to Snug Cove is 20 minutes.
           </p>
         </>
       ) : locationSlug === 'whistler' ? (
