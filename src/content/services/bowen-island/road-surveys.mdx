@@ -2,7 +2,7 @@
 title: "Road Surveys in Bowen Island"
 description: "Professional Road Surveys in Bowen Island, establishing legal boundaries, alignments, horizontal curves, and geometric layouts for strata roads, forest service roads, access roads or highways."
 locationName: 'Bowen Island'
-heroImage: '/images/bowen-island.webp'
+heroImage: '/images/bowen-island/20260806_154309.webp'
 localAuthorityName: 'Bowen Island Municipality'
 municipalLink: 'https://bowenislandmunicipality.ca/property-development/planning-development/'
 serviceName: "Road Surveys"
@@ -11,6 +11,14 @@ serviceName: "Road Surveys"
 import ServiceTemplate from '../../../templates/ServiceTemplate'
 
 export const metadata = {
+  heroImageAlt: "A survey tripod on a paved walk beside a chain fence, with benches and apartment buildings.",
+  galleryImages: [
+    {
+      "src": "/images/bowen-island/20260806_154309.webp",
+      "alt": "A survey tripod on a paved walk beside a chain fence, with benches and apartment buildings.",
+      "caption": "A tripod on a paved walk."
+    }
+  ],
   schema: {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
@@ -19,7 +27,7 @@ export const metadata = {
   "url": "https://www.tantalusgeomatics.com/bowen-island/services/road-surveys/",
   "telephone": "+16042139934",
   "priceRange": "$$",
-  "image": "https://www.tantalusgeomatics.com/images/bowen-island.webp",
+  "image": "https://www.tantalusgeomatics.com/images/bowen-island/20260806_154309.webp",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Bowen Island",
@@ -44,7 +52,7 @@ export const metadata = {
   title: "Road Surveys in Bowen Island",
   description: "Professional Road Surveys in Bowen Island, establishing legal boundaries, alignments, horizontal curves, and geometric layouts for strata roads, forest service roads, access roads or highways.",
   locationName: 'Bowen Island',
-  heroImage: '/images/bowen-island.webp',
+  heroImage: '/images/bowen-island/20260806_154309.webp',
   localAuthorityName: 'Bowen Island Municipality',
   municipalLink: 'https://bowenislandmunicipality.ca/property-development/planning-development/',
   serviceName: "Road Surveys",
@@ -132,10 +140,5 @@ export default ({ children }) => (
 )
 
 Whether designing new transportation infrastructure, dedicating public access for a major municipal subdivision, or resolving historical access rights in <span className="text-brand-green font-semibold">Bowen Island</span>, the establishment and surveying of roads is an intensely regulated legal process. 
-
-<picture className="w-full md:w-1/2 md:float-right mb-6 md:ml-8 md:mb-8 block">
-  <source srcSet="/images/road-surveys.webp" type="image/webp" sizes="(max-width: 768px) 100vw, 600px" />
-  <img src="/images/road-surveys.webp" alt="BC Land Surveyor performing Road Surveys in Bowen Island, BC" width="600" height="400" fetchPriority="high" className="w-full h-auto rounded-2xl shadow-lg border border-slate-200 object-cover" />
-</picture>
 
 The design and creation of road sits at the intersection of provincial statutes, municipal regulations and provincial engineering design standards, and are routinely required to successfully subdivide or stratify a parcel of land. Tantalus Geomatics Land Surveying provides the professional services necessary to support the design, survey and registration of new roads.

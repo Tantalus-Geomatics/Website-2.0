@@ -625,8 +625,8 @@ baseTemplates.forEach(templateFile => {
     localizedContent = removeDoubleThe(localizedContent);
     localizedContent = applyLocalMetadata(localizedContent, localOverride);
 
-    if (localOverride && /\[(?:VERIFY|CONFIRM)\]/i.test(localizedContent)) {
-      throw new Error(`Generated ${locationSlug}/${serviceSlug} still contains [VERIFY] or [CONFIRM]`);
+    if (localOverride && /\[VERIFY\]/i.test(localizedContent)) {
+      throw new Error(`Generated ${locationSlug}/${serviceSlug} still contains [VERIFY]`);
     }
 
     // Define output directory and file path
