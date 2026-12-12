@@ -101,7 +101,7 @@ export const SERVICE_META_DESCRIPTIONS: Record<string, string> = {
   "/the-sea-to-sky/services/building-strata-surveys/": "Building Strata Surveys in the Sea to Sky: strata lots, common and limited common property in multi-unit buildings. Tantalus Geomatics, across the corridor.",
   "/squamish/services/consolidation-surveys/": "Consolidation surveys in Squamish by a BC Land Surveyor: joining two adjoining lots into one parcel. The District fee for that application is $500.",
   "/whistler/services/consolidation-surveys/": "Consolidation surveys in Whistler by a BC Land Surveyor: joining adjoining lots into one parcel, with zoning and development permit rules still applying.",
-  "/pemberton/services/consolidation-surveys/": "Consolidation surveys in Pemberton by a BC Land Surveyor: joining adjoining lots, while Village subdivision approval still applies to the plan.",
+  "/pemberton/services/consolidation-surveys/": "Consolidation surveys in Pemberton by a BC Land Surveyor: adjoining surveyed lots deposited under Land Title Act s.100, without approving-officer approval.",
   "/lillooet/services/consolidation-surveys/": "Consolidation Surveys in Lillooet: combining adjacent parcels into one legal parcel for your site. BCLS-led Tantalus Geomatics, for District of Lillooet.",
   "/west-vancouver/services/consolidation-surveys/": "Consolidation Surveys in West Vancouver: combining adjacent parcels into one legal parcel for your site. Tantalus Geomatics, for West Vancouver permits.",
   "/bowen-island/services/consolidation-surveys/": "Consolidation Surveys in Bowen Island: combining adjacent parcels into one legal parcel for your site. Tantalus Geomatics, for Bowen Island Municipality.",
