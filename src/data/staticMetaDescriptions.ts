@@ -16,7 +16,7 @@ export const STATIC_META_DESCRIPTIONS = {
   "/pemberton/": "Pemberton land surveys by Tantalus Geomatics: boundary, topographic and subdivision plans for the Village and the surrounding SLRD Area C.",
   "/the-sea-to-sky/": "Land surveying across the Sea to Sky corridor, from Squamish to Whistler and Pemberton. Tantalus Geomatics delivers legal, topographic and construction surveys.",
   "/west-vancouver/": "West Vancouver land surveys by Tantalus Geomatics: boundary, topographic and subdivision plans for the District, including the foreshore.",
-  "/bowen-island/": "Bowen Island land surveying by Tantalus Geomatics: boundary surveys, topographic site plans and legal plans for Bowen Island Municipality applications.",
+  "/bowen-island/": "Bowen Island land surveying by a BC Land Surveyor: boundary surveys, topographic site plans and subdivision plans for the island municipality.",
   "/district-north-vancouver/": "District of North Vancouver land surveyor: Tantalus Geomatics prepares boundary surveys, subdivision plans and covenant surveys for DNV permit applications.",
   "/city-north-vancouver/": "City of North Vancouver land surveys from Tantalus Geomatics: building location surveys, lot consolidations and strata plans for CNV permit applications.",
   "/gibsons/": "Land surveying in Gibsons on the Sunshine Coast. Tantalus Geomatics provides boundary, topographic and legal surveys for Town of Gibsons permit applications.",

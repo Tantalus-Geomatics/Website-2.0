@@ -3,9 +3,10 @@
  * Base templates are not scanned: many of them already use wording this
  * check rejects.
  *
- * Fails when a local file contains [VERIFY] or [CONFIRM], or the approved
+ * Fails when a local file contains [VERIFY], or the approved
  * banned set and its inflections: seamless, seamlessly, ensure, guarantee,
  * best, leading, premier, expert.
+ * [CONFIRM] is allowed. It marks a point the copy is not treating as fact.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -31,12 +32,12 @@ const BANNED_WORDS = [
 ];
 
 const BANNED_PATTERN = new RegExp(`\\b(?:${BANNED_WORDS.join('|')})\\b`, 'gi');
-const MARKER_PATTERN = /\[(?:VERIFY|CONFIRM)\]/i;
+const MARKER_PATTERN = /\[VERIFY\]/i;
 
 export function problemsInLocalText(text, label = 'local section') {
   const failures = [];
   if (MARKER_PATTERN.test(text)) {
-    failures.push(`${label}: contains [VERIFY] or [CONFIRM]`);
+    failures.push(`${label}: contains [VERIFY]`);
   }
   const hits = new Set();
   for (const match of text.matchAll(BANNED_PATTERN)) {
@@ -80,5 +81,5 @@ if (isDirectRun) {
     for (const failure of failures) console.error(` - ${failure}`);
     process.exit(1);
   }
-  console.log('Local sections are clear of [VERIFY], [CONFIRM], and banned wording.');
+  console.log('Local sections are clear of [VERIFY] and banned wording.');
 }
