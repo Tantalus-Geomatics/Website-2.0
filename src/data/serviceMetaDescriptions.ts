@@ -327,7 +327,7 @@ export const SERVICE_META_DESCRIPTIONS: Record<string, string> = {
   "/whistler/services/subdivisions-surveys/": "Subdivision surveys in Whistler by a BC Land Surveyor: a sketch plan for the Approving Officer, usable site area, and registration before a building permit.",
   "/pemberton/services/subdivisions-surveys/": "Subdivision surveys in Pemberton by a BC Land Surveyor: a Village tentative approval letter, or the provincial approving officer for SLRD land.",
   "/lillooet/services/subdivisions-surveys/": "Subdivision Surveys in Lillooet: from initial design through to Land Title Office plan filing. BCLS-led Tantalus Geomatics, for District of Lillooet.",
-  "/west-vancouver/services/subdivisions-surveys/": "Subdivision surveys in West Vancouver by a BC Land Surveyor: a District approving officer, a preliminary review, and fees from $5,000.",
+  "/west-vancouver/services/subdivisions-surveys/": "Subdivision surveys in West Vancouver by a BC Land Surveyor: an approving officer appointed by council, and application fees from $5,000.",
   "/bowen-island/services/subdivisions-surveys/": "Subdivision Surveys in Bowen Island: from initial design through to Land Title Office plan filing. BCLS-led Tantalus Geomatics, for Bowen Island Municipality.",
   "/britannia-beach/services/subdivisions-surveys/": "Subdivision Surveys in Britannia Beach: from initial design through to Land Title Office plan filing. BCLS-led Tantalus Geomatics, for SLRD permits.",
   "/furry-creek/services/subdivisions-surveys/": "Subdivision Surveys in Furry Creek: from initial design through to Land Title Office plan filing. BCLS-led Tantalus Geomatics, for SLRD permits.",

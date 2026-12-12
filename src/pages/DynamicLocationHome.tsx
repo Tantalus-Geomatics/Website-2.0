@@ -214,7 +214,7 @@ export default function DynamicLocationHome() {
         <>
           <h2>Professional Land Surveying in West Vancouver, BC</h2>
           <p>
-            Tantalus prepares boundary surveys, topographic site plans, and subdivision and strata plans for the District of West Vancouver. The District's approving officer approves a subdivision. A building permit also needs a development permit when the lot is in an official community plan development permit area.
+            Tantalus prepares boundary surveys, topographic site plans, and subdivision and strata plans for the District of West Vancouver. The District's approving officer, appointed by council, approves a subdivision. A building permit also needs a development permit when the lot is in an official community plan development permit area.
           </p>
           <p>
             A topographic survey or site plan is a drawing of the ground for a designer or a permit. It is not a plan deposited at the Land Title Office. What that drawing covers is on the <Link to="/west-vancouver/services/topographic-surveys-and-site-plans/">topographic surveys</Link> page.
