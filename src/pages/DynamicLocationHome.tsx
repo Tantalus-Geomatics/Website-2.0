@@ -38,6 +38,13 @@ const WEST_VANCOUVER_HUB_PHOTOS = [
   },
 ];
 
+const DISTRICT_NORTH_VANCOUVER_HUB_PHOTOS = [
+  {
+    src: '/images/district-north-vancouver/20261102_161727.webp',
+    alt: 'A total station on a yellow tripod, with conifers and snow-covered mountains beyond.',
+  },
+];
+
 const SQUAMISH_HUB_PHOTOS = [
   {
     src: '/images/squamish/hub-valley.webp',
@@ -59,7 +66,7 @@ const HUB_HERO: Partial<Record<ValidLocation, string>> = {
   whistler: 'Land surveying by a BC Land Surveyor (BCLS) in Whistler, BC — strata conversions, easement plans, and topographic surveys tailored to Resort Municipality of Whistler permitting requirements.',
   pemberton: 'Land surveying by a BC Land Surveyor (BCLS) in Pemberton, BC — for the Village of Pemberton and for Squamish-Lillooet Regional District Electoral Area C.',
   'west-vancouver': 'Land surveying by a BC Land Surveyor (BCLS) in West Vancouver, BC — for the District of West Vancouver.',
-  'district-north-vancouver': 'Land surveying by a BC Land Surveyor (BCLS) in the District of North Vancouver — boundary surveys, subdivision plans, and covenant work tailored to DNV Development Services permitting requirements.',
+  'district-north-vancouver': 'Land surveying by a BC Land Surveyor (BCLS) in the District of North Vancouver — boundary surveys, topographic site plans, and subdivision plans for District permits.',
   'city-north-vancouver': 'Land surveying by a BC Land Surveyor (BCLS) in the City of North Vancouver — building location surveys, lot consolidations, and strata plans tailored to CNV Community Development permitting requirements.',
 };
 
@@ -73,7 +80,7 @@ const HUB_WORK: Record<ValidLocation, string> = {
   'bowen-island': 'boundary surveys, topographic site plans and legal plans for Bowen Island Municipality',
   'britannia-beach': 'boundary, topographic and legal surveys for SLRD planning applications just south of Squamish',
   'furry-creek': 'boundary, topographic and construction surveys for Squamish-Lillooet Regional District approvals',
-  'district-north-vancouver': 'boundary surveys, subdivision plans and covenant surveys for DNV permit applications',
+  'district-north-vancouver': 'boundary surveys, topographic site plans, and subdivision and strata plans for District of North Vancouver permits',
   'city-north-vancouver': 'building location surveys, lot consolidations and strata plans for CNV permit applications',
   gibsons: 'boundary, topographic and legal surveys for Town of Gibsons permit applications',
   sechelt: 'boundary, topographic and legal plans for District of Sechelt development applications',
@@ -186,9 +193,9 @@ export default function DynamicLocationHome() {
       locationName={displayName}
       localAuthorityName={localAuthorityName}
       municipalLink={municipalLink}
-      locationImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS : locationSlug === 'west-vancouver' ? WEST_VANCOUVER_HUB_PHOTOS : locationImages}
-      galleryImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS : locationSlug === 'west-vancouver' ? WEST_VANCOUVER_HUB_PHOTOS : undefined}
-      heroImageAlt={locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS[0].alt : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS[0].alt : locationSlug === 'west-vancouver' ? WEST_VANCOUVER_HUB_PHOTOS[0].alt : undefined}
+      locationImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS : locationSlug === 'west-vancouver' ? WEST_VANCOUVER_HUB_PHOTOS : locationSlug === 'district-north-vancouver' ? DISTRICT_NORTH_VANCOUVER_HUB_PHOTOS : locationImages}
+      galleryImages={locationSlug === 'squamish' ? SQUAMISH_HUB_PHOTOS : locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS : locationSlug === 'west-vancouver' ? WEST_VANCOUVER_HUB_PHOTOS : locationSlug === 'district-north-vancouver' ? DISTRICT_NORTH_VANCOUVER_HUB_PHOTOS : undefined}
+      heroImageAlt={locationSlug === 'whistler' ? WHISTLER_HUB_PHOTOS[0].alt : locationSlug === 'pemberton' ? PEMBERTON_HUB_PHOTOS[0].alt : locationSlug === 'west-vancouver' ? WEST_VANCOUVER_HUB_PHOTOS[0].alt : locationSlug === 'district-north-vancouver' ? DISTRICT_NORTH_VANCOUVER_HUB_PHOTOS[0].alt : undefined}
     >
       {locationSlug === 'squamish' ? (
         <>
@@ -218,6 +225,16 @@ export default function DynamicLocationHome() {
           </p>
           <p>
             A topographic survey or site plan is a drawing of the ground for a designer or a permit. It is not a plan deposited at the Land Title Office. What that drawing covers is on the <Link to="/west-vancouver/services/topographic-surveys-and-site-plans/">topographic surveys</Link> page.
+          </p>
+        </>
+      ) : locationSlug === 'district-north-vancouver' ? (
+        <>
+          <h2>Professional Land Surveying in the District of North Vancouver, BC</h2>
+          <p>
+            Tantalus Geomatics prepares boundary surveys, topographic site plans, and subdivision and strata plans for the District of North Vancouver. The approving officer under the Land Title Act, section 77, decides a subdivision. A simple two-lot subdivision is roughly six months, from a preliminary application to a detailed one.
+          </p>
+          <p>
+            A topographic survey or site plan is a drawing of the ground for a designer or a permit. It is not a plan deposited at the Land Title Office. Building permits follow Construction Bylaw 8271 and the District's Master Requirements List. What a site plan covers is on the <Link to="/district-north-vancouver/services/topographic-surveys-and-site-plans/">topographic surveys</Link> page.
           </p>
         </>
       ) : locationSlug === 'whistler' ? (

@@ -9,9 +9,12 @@ Statutory Right of Way Surveys in <span className="text-brand-green font-semibol
 
 ### **Body**
 
+{{INTRO_START}}
 When expanding utility networks, developing major pipeline infrastructure, or installing municipal services in <span className="text-brand-green font-semibold">{{LOCATION_NAME}}</span>, acquiring the right to cross both private and Crown land is a legal requirement. A Statutory Right of Way (SRW) is a legal instrument defined under the **Land Title Act** which allows governments, public utilities, and designated corporations to hold the right to use another's land for a specific purpose. 
 
 Tantalus Geomatics Land Surveying provides the professional services necessary to physically establish the boundaries of Statutory Right of Ways and prepare the associated plans for registration at the Land Title Office. Whether your project crosses fee-simple titled land or unsurveyed Crown land, our team helps navigate the legislative complexities on your behalf, including working with the Land Title and Survey Authority, the BC Energy Regulator, the Surveyor General's office and local government.
+{{INTRO_END}}
+{{LOCAL_SECTION}}
 
 ### **Steps**
 

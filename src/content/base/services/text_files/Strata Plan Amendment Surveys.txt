@@ -9,11 +9,14 @@ Strata Amendment Surveys in <span className="text-brand-green font-semibold">{{L
 
 ### **Body**
 
+{{INTRO_START}}
 As buildings and communities in <span className="text-brand-green font-semibold">{{LOCATION_NAME}}</span> age and evolve, the spatial and legal needs of the property owners inevitably change. Whether you are a strata corporation redefining limited common property, or a developer subdividing existing strata lots, altering an existing strata development is a complex legal and administrative process.
 
 The **Strata Property Act** provides several distinct mechanisms for amending a strata plan. These include designating or removing Limited Common Property (LCP) under Section 257, subdividing or consolidating strata lots under Section 259, making land held by the strata corporation into a new strata lot under Section 262, or adding a strata lot back into the common property under Section 263. While the legislation frequently refers to preparing a "subdivision, reference or explanatory plan" for these actions, the Land Title and Survey Authority of British Columbia (LTSA) administers these changes by requiring the *BCLS* to prepare specialized "amending sheets", which replaces the corresponding page of the original strata plan with a depiction of the amended portion of the development.
 
 While altering LCP designations that are depicted on the original registered strata plan requires a unanimous vote and a formal plan amendment under Section 257, Sections 74 and 75 of the **Strata Property Act** offer a highly strategic and flexible alternative. Under Section 74, existing common property can be designated as LCP through a resolution passed by a 3/4 vote at an annual or special general meeting, provided it is accompanied by a precise sketch plan filed in the Land Title Office. Conversely, Section 75 allows for the removal of an LCP designation that was originally created under Section 74 via the same 3/4 voting threshold and sketch plan process.
+{{INTRO_END}}
+{{LOCAL_SECTION}}
 
 ### **Steps**
 
