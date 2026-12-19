@@ -9,9 +9,12 @@ Building Strata Surveys in <span className="text-brand-green font-semibold">{{LO
 
 ### **Body**
 
+{{INTRO_START}}
 Creating a building strata allows developers and property owners in <span className="text-brand-green font-semibold">{{LOCATION_NAME}}</span> to maximize the value and utility of their real estate by dividing a structure into individually owned strata lots while maintaining communal governance over shared spaces. A building strata typically defines the boundaries of its strata lots by reference to the physical floors, walls, and ceilings of the structure. Tantalus Geomatics Land Surveying delivers the professional services and strategic guidance required to accurately define your multi-family, commercial, or mixed-use development.
 
 A critical element of the building strata process is ensuring that the parent parcel is accurately defined before the strata is registered. Rule 7-2 of the **Survey and Plan Rules** mandates that prior to registration, the parent parcel must be fully monumented, any boundary discrepancies must be resolved, and natural boundaries must be established based on their present location under the **Land Title Act**. Additionally, under Section 244(1)(f) of the **Strata Property Act**, we must assess the building perimeter prior to registering the strata plan to certify that all buildings are wholly within the external boundaries of the parent parcel, or that appropriate and necessary easements exist to cover any structural encroachments.
+{{INTRO_END}}
+{{LOCAL_SECTION}}
 
 ### **Steps**
 
